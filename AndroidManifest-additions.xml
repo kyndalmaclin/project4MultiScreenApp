@@ -1,0 +1,8 @@
+<!-- Inside <manifest>, above <application> -->
+<uses-permission android:name="android.permission.INTERNET" />
+
+<!-- Inside <application>, next to MainActivity -->
+<activity
+    android:name=".DetailActivity"
+    android:exported="false"
+    android:parentActivityName=".MainActivity" />
